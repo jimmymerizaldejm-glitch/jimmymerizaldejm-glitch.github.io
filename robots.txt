@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jimmymerizaldejm-glitch.github.io/sitemap.xml
